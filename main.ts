@@ -11,9 +11,9 @@ const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 // Node budgets (search counts, never the clock): a set's ten cubes stay well inside the wall.
 const LADDER = [
-  { maxLength: 20, nodes: 50_000_000 },
-  { maxLength: 21, nodes: 22_000_000 },
-  { maxLength: 22, nodes: 6_000_000 },
+  { maxLength: 20, nodes: 100_000_000 },
+  { maxLength: 21, nodes: 20_000_000 },
+  { maxLength: 22, nodes: 5_000_000 },
 ];
 
 function answer(cube) {
